@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cataas - Gatos Incríveis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🐱 CATAAS</h1>
+      <p class="subtitle">Sistema de Gatos Aleatórios • Cat as a Service</p>
+    </header>
+
+    <div class="controls">
+      <div class="input-group">
+        <label for="tags">Tags (separadas por vírgula)</label>
+        <input type="text" id="tags" placeholder="cute, orange, black, sleepy">
+      </div>
+      <div class="input-group">
+        <label for="text">Texto no gato</label>
+        <input type="text" id="text" placeholder="Olá, eu sou um gato!">
+      </div>
+      <div class="input-group">
+        <label for="type">Tipo de imagem</label>
+        <select id="type">
+          <option value="">Imagem Normal</option>
+          <option value="gif">GIF Animado</option>
+        </select>
+      </div>
+      <button onclick="gerarGato()">🐾 Gerar Novo Gato</button>
+    </div>
+
+    <div class="main-content">
+      <div class="cat-display" id="catDisplay">
+        <div class="loading">Carregando um gato fofo...</div>
+      </div>
+
+      <div class="sidebar">
+        <h3>Configurações do Texto</h3>
+        
+        <div class="slider-group">
+          <label>Tamanho da fonte: <span id="fontSizeValue">50</span>px</label>
+          <input type="range" id="fontSize" min="20" max="120" value="50">
+        </div>
+        
+        <div class="color-group">
+          <label>Cor do texto</label>
+          <input type="color" id="fontColor" value="#ffffff">
+        </div>
+
+        <button onclick="gerarGato()" class="btn-large">🔄 Gerar Novo Gato</button>
+
+        <div class="history">
+          <h3>Histórico de Gatos</h3>
+          <div id="history"></div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      Feito com ❤️ usando a API <a href="https://cataas.com" target="_blank">Cataas.com</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
